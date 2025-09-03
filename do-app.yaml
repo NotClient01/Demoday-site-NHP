@@ -1,0 +1,9 @@
+name: new-horizon-precision
+static_sites:
+  - name: web
+    git:
+      repo_clone_url: https://github.com/NotClient01/NHP-Site-8-24.git
+      branch: main
+    source_dir: .
+    routes:
+      - path: /
